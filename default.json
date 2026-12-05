@@ -41,7 +41,7 @@
     },
     {
       "description": "These 0.x tools ship routine releases as minor and patch bumps, which Renovate marks as breaking. Keep them in the automerged group; majors still get their own PR",
-      "matchPackageNames": ["uv", "astral-sh/uv", "ghcr.io/astral-sh/uv", "markdownlint-cli2", "DavidAnson/markdownlint-cli2", "google.golang.org/api"],
+      "matchPackageNames": ["uv", "astral-sh/uv", "ghcr.io/astral-sh/uv", "markdownlint-cli2", "DavidAnson/markdownlint-cli2", "rumdl", "rvben/rumdl", "google.golang.org/api"],
       "matchUpdateTypes": ["minor", "patch"],
       "groupName": "all dependencies",
       "minimumReleaseAge": "7 days",
