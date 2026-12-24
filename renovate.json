@@ -4,7 +4,7 @@
   "customManagers": [
     {
       "customType": "regex",
-      "managerFilePatterns": ["/(^|/)mise\\.toml$/"],
+      "managerFilePatterns": [".github/scripts/check-renovate.sh"],
       "matchStrings": [
         "# renovate: datasource=docker depName=(?<depName>[^\\s]+)\\s+RENOVATE_IMAGE=[^\\s]+:(?<currentValue>[^@\\s]+)@(?<currentDigest>sha256:[a-f0-9]{64})"
       ],
