@@ -22,11 +22,10 @@ jobs:
     runs-on: ubuntu-26.04
     timeout-minutes: 10
     permissions:
-      checks: read
+      actions: read
       contents: read
-      pull-requests: read
     steps:
       - name: Check
         id: check
-        uses: AndreaCovelli/repo-baseline/.github/actions/check@a9310352317e707bffc0e031caf29d3c48d7eb97 # v1.1.0
+        uses: AndreaCovelli/repo-baseline/.github/actions/check@9e0b411baa11ff7100d9443ff421fbb3648606b1 # v3.0.0
 
